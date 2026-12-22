@@ -3,8 +3,8 @@
 #   brew tap krz-labs/tap && brew install --cask orgstar
 
 cask "orgstar" do
-  version "2.1.5"
-  sha256 "0e6287b9f045d64a84500d5a072a1c60f3fa33c9baeb20176233fdb6ab547da8"
+  version "2.1.6"
+  sha256 "b7a7c196e6172cabfe71b289ae5cd74821a535ed4ba71bd22d40f6bfd33d0daf"
 
   url "https://files.krz.sh/orgstar/orgstar-#{version}.dmg"
   name "orgstar"
